@@ -1,5 +1,5 @@
-B2B 커머스 백엔드 · Java, Spring Boot
+커머스 서비스의 화면, 서버, 인프라를 다 만져요.
 
-레거시 커머스 이전 작업 중. 남는 시간엔 Claude Code 도구 제작.
+요즘은 AI한테 일을 어디까지 맡길 수 있는지 이것저것 해 보고 있어요.
 
 [openitem.co.kr](https://openitem.co.kr)
